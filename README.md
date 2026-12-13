@@ -1,5 +1,9 @@
 # Your Wallet's One-Line Yelp Review of Your Spending
 
+[![make.fun](https://make.fun/badge/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd.svg)](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
+[![rank](https://make.fun/badge/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/jp979690/wallet-yelp-spending/rank.svg)](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
+[![reward](https://make.fun/badge/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/jp979690/wallet-yelp-spending/reward.svg)](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
+
 A worn-out wallet rates its owner one star: emptied at
 2:13 a.m. for phone-case "essentials", three gym subscriptions
 it never agreed to witness, and still asked why it feels thin.
