@@ -2,6 +2,7 @@
 
 At most 199 characters, star-rating energy, with the specifics only
 the wallet was there to witness.
+Revised after a first run so the thin-wallet complaint closes it.
 """
 
 import os
